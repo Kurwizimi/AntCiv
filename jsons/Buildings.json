@@ -379,7 +379,16 @@
 	},
 	//Era 7
 	{
-		"name": "Mill",
+		"name": "Plantation", //EXCLUSIVE
+		"hurryCostModifier": 0,
+		"cost": 300,
+		"maintenance": 1,
+		"requiredBuilding": "Granary",
+		"uniques": [ "Destroyed when the city is captured"], ///something differrent
+		"requiredTech": "Casus Belli"
+	},
+	{
+		"name": "Mill", //EXCLUSIVE
 		"cost": 450,
 		"production": 4,
 		"percentStatBonus": {"production": 10},
@@ -391,16 +400,15 @@
 		"requiredTech": "Builders"
 	},
 	{
-		"name": "Hill Fort",
-		"cityStrength": 17,
-		"cityHealth": 25,
-		"hurryCostModifier": 25,
-		"cost": 500,
-		"requiredBuilding": "Palisade",
-		"requiredTech": "Generals",
-		"uniques": ["Destroyed when the city is captured"]
+		"name": "Bastion", //EXCLUSIVE
+		"hurryCostModifier": 0,
+		"cost": 300,
+		"maintenance": 1,
+		"requiredBuilding": "Aphid Abattoir",
+		"uniques": ["New [Military] units start with [15] XP [in this city]", "Destroyed when the city is captured"], ///something differrent
+		"requiredTech": "Casus Belli"
 	},
-
+	
 	//Era 8
 	{
 		"name": "Library",
@@ -442,6 +450,16 @@
 		"requiredTech": "Teachers"
 	},
 	{
+		"name": "Hill Fort",
+		"cityStrength": 17,
+		"cityHealth": 25,
+		"hurryCostModifier": 25,
+		"cost": 500,
+		"requiredBuilding": "Palisade",
+		"requiredTech": "Generals",
+		"uniques": ["Destroyed when the city is captured"]
+	},
+	{
 		"name": "Public Bath",
 		"happiness": 3,
 		"requiredBuilding": "Zoo",
@@ -457,6 +475,26 @@
 		"cost": 580,
 		"requiredTech": "Agriculture",
 		//"uniques": []
+	},
+	{
+		"name": "Monument",
+		"culture": 3,
+		"percentStatBonus": {"culture": 33},
+		"requiredBuilding": "Grand Mural",
+		"maintenance": 3,
+		"cost": 600,
+		"requiredTech": "Communities",
+		"uniques": ["Destroyed when the city is captured"] //DIFFERNT NEEDED
+	},
+	{
+		"name": "Calling Point",
+		"faith": 4,
+		"requiredBuilding": "Secret Altar",
+		"maintenance": 2,
+		"hurryCostModifier": 25,
+		"cost": 500,
+		"requiredTech": "Miitary Training",
+		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured"] //ABITITY NEEDED
 	},
 	{
 		"name": "Barracks",
