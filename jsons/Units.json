@@ -445,6 +445,26 @@
 		"attackSound": "nonmetalhit"
 	},
 	{
+		"name": "Envoy",
+		"unitType": "Fighter", //Could be different
+		"movement": 0,
+		"strength": 1,
+		"rangedStrength": 1,
+		"range": 1,
+		"interceptRange": 0,
+		"cost": 150,
+		"requiredTech": "Diplomacy",
+		//"upgradesTo": "",
+		//"obsoleteTech": "",
+		"uniques": [
+			"[+4] Sight",
+			"Cannot attack",
+			"[-100]% Strength <vs [All] units>",
+			"[-100]% Strength <vs cities>",
+			"Never appears as a Barbarian unit"
+		],
+	},
+	{
 		"name": "Shortwing",
 		"unitType": "Fighter",
 		"movement": 1,
@@ -455,8 +475,8 @@
 		"cost": 325,
 		"requiredTech": "Flight",
 		"requiredResource": "Sap",
-		//"upgradesTo": "",
-		//"obsoleteTech": "",
+		"upgradesTo": "Longwing",
+		"obsoleteTech": "Gardeners",
 		"uniques": ["[50]% chance to intercept air attacks", "[+150]% Strength <vs [Bomber] units>", "[+150]% Strength <vs [Helicopter] units>"],
 		"attackSound": "machinegun"
 	},
@@ -470,8 +490,8 @@
 		"cost": 325,
 		"requiredTech": "Flight",
 		"requiredResource": "Sap",
-		//"upgradesTo": "",
-		//"obsoleteTech": "",
+		"upgradesTo": "Acid-Dropper",
+		"obsoleteTech": "Conquerers",
 		"attackSound": "bombing"
 	},
 	{
@@ -479,15 +499,57 @@
 		"unitType": "Gunpowder",
 		"movement": 2,
 		"strength": 20,
-		"cost": 375,
+		"cost": 325,
 		"requiredTech": "Flight",
 		"uniques": ["May Paradrop to [Land] tiles up to [6] tiles away <in [{Friendly} {Rock}] tiles>", "Never appears as a Barbarian unit"],
 		"attackSound": "shot"
-		//"upgradesTo": "",
-		//"obsoleteTech": "",
+		"upgradesTo": "Drop-down",
+		"obsoleteTech": "Builders",
 	},
 
 	//Era Seven
+		{
+		"name": "Longwing",
+		"unitType": "Fighter",
+		"movement": 1,
+		"strength": 35,
+		"rangedStrength": 35,
+		"range": 8,
+		"interceptRange": 7,
+		"cost": 375,
+		"requiredTech": "Gardeners",
+		"requiredResource": "Sap",
+		"upgradesTo": "Gynes",
+		"obsoleteTech": "Kindness",
+		"uniques": ["[50]% chance to intercept air attacks", "[+150]% Strength <vs [Bomber] units>", "[+150]% Strength <vs [Helicopter] units>"],
+		"attackSound": "machinegun"
+	},
+	{
+		"name": "Acid-Dropper",
+		"unitType": "Bomber",
+		"movement": 1,
+		"strength": 45,
+		"rangedStrength": 45,
+		"range": 8,
+		"cost": 375,
+		"requiredTech": "Flight",
+		"requiredResource": "Sap",
+		"upgradesTo": "Sparkstarter",
+		"obsoleteTech": "Honour",
+		"attackSound": "bombing"
+	},
+	{
+		"name": "Drop-down",
+		"unitType": "Gunpowder",
+		"movement": 2,
+		"strength": 25,
+		"cost": 310,
+		"requiredTech": "Builders",
+		"uniques": ["May Paradrop to [Land] tiles up to [8] tiles away <in [{Friendly} {Land}] tiles>", "Never appears as a Barbarian unit"],
+		"attackSound": "shot"
+		"upgradesTo": "Dealate",
+		"obsoleteTech": "Pride",
+	},
 	{
 		"name": "Phalanx",
 		"unitType": "Sword",
@@ -582,6 +644,43 @@
 		"promotions": ["Ignore terrain cost"],
 		"uniques" : ["[+1] Sight", "Never appears as a Barbarian unit"],
 		"attackSound": "nonmetalhit"
+	},
+	
+		{
+		"name": "Gynes",
+		"unitType": "Fighter",
+		"movement": 1,
+		"strength": 50,
+		"rangedStrength": 50,
+		"range": 10,
+		"interceptRange": 9,
+		"cost": 425,
+		"requiredTech": "Kindness",
+		"requiredResource": "Sap",
+		"uniques": ["[50]% chance to intercept air attacks", "[+150]% Strength <vs [Bomber] units>", "[+150]% Strength <vs [Helicopter] units>"],
+		"attackSound": "machinegun"
+	},
+	{
+		"name": "Acid-Dropper",
+		"unitType": "Bomber",
+		"movement": 1,
+		"strength": 60,
+		"rangedStrength": 60,
+		"range": 10,
+		"cost": 425,
+		"requiredTech": "Honour",
+		"requiredResource": "Sap",
+		"attackSound": "bombing"
+	},
+	{
+		"name": "Dealate",
+		"unitType": "Gunpowder",
+		"movement": 2,
+		"strength": 30,
+		"cost": 340,
+		"requiredTech": "Pride",
+		"uniques": ["May Paradrop to [Land] tiles up to [10] tiles away <in [{Friendly} {Rock}] tiles>", "Never appears as a Barbarian unit"], //Extra serenght when surrounded
+		"attackSound": "shot"
 	},
 	
 
