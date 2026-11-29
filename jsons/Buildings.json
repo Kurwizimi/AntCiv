@@ -493,7 +493,7 @@
 		"maintenance": 2,
 		"hurryCostModifier": 25,
 		"cost": 500,
-		"requiredTech": "Miitary Training",
+		"requiredTech": "Military Training",
 		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured"] //ABITITY NEEDED
 	},
 	{
