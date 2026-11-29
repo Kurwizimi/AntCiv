@@ -120,6 +120,37 @@
 		"style": "bee"
 	},
 
+
+
+
+
+	{
+		"name": "Dorylini Ants", //Army ants
+		"leaderName": "Aenictus",
+		"adjective": ["dorylini"],
+		"startBias": [""],
+		"preferredVictoryType": "Domination",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"denounced": "",
+		"declaringfriendship": "",
+
+		"outerColor": [200,70,14],
+		"innerColor": [190,220,60],
+		"uniqueName": "Nomadic Terror",
+		"cities": ["Dorylini Anthill"]
+	}
+
 	//Barbarian
 	{
 		"name": "Barbarians",
