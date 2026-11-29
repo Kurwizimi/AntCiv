@@ -14,6 +14,34 @@
 		"uniques": ["Indicates the capital city"]
 	},
 	{
+		"name": "Bivouac",
+		"replaces": "Queen's Chamber",
+		"uniqueTo": "Dorylini Ants",
+		"isNationalWonder": true,
+		"cityStrength": 5,
+		"cityHealth": 5,
+		"food": 1,
+		"production": 1,
+		"science": 1,
+		"gold": 1,
+		"culture": 1,
+		"cost": 1,
+		"uniques": ["Indicates the capital city",
+					"Comment [+15% Strength for All units within 5 tiles of this city]",
+					"Comment [Can be relocated to another city, chanigng the capital city]"]
+	},
+	{
+		"name": "Relocate Bivouac",
+		"cost": 150,
+		"hurryCostModifier": 200,
+		"uniques": ["Remove [Bivouac] [in all cities] <hidden from users>", "Gain a free [Palace] [in this city] <hidden from users>", 
+					"Unavailable <in cities with a [Bivouac]> <hidden from users>", 
+					"Only available <for [Dorilini Ants] Civilizations>",
+					"Cost increases by [15] when built <hidden from users>",
+					"Will not be displayed in Civilopedia <hidden from users>",]
+        },
+	{
+	{
 		"name": "Throne",
 		"culture": 2,
 		"cost": 40,
