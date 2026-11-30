@@ -1,30 +1,30 @@
 [
    {
-        "name": "Great Chancellor",
+        "name": "Chancellor",
         "unitNames": [] 
     }
    {
-        "name": "Great Researcher",
+        "name": "Researcher",
         "unitNames": [] 
     }
    {
-        "name": "Great Diplomat",
+        "name": "Diplomat",
         "unitNames": [] 
     }
    {
-        "name": "Great Miner",
+        "name": "Miner",
         "unitNames": [] 
     }
    {
-        "name": "Great Vizier",
+        "name": "Vizier",
         "unitNames": [] 
     }
    {
-        "name": "Great Commander",
+        "name": "Commander",
         "unitNames": ["Peanut"] 
     }
    {
-        "name": "Great Climber",
+        "name": "Climber",
         "unitNames": [] 
     }
 ]
