@@ -124,6 +124,34 @@
 
 
 
+
+	{
+		"name": "Acrobat Ants",
+		"leaderName": "Valentine",
+		"adjective": ["acrobat"],
+		"startBias": [""],
+		"preferredVictoryType": "Domination",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"denounced": "",
+		"declaringfriendship": "",
+
+		"outerColor": [250,135,135],
+		"innerColor": [219,219,219],
+		"uniqueName": "Crematogaster",
+		"cities": ["Acrobat Anthill"]
+	}
+	
 	{
 		"name": "Dorylini Ants", //Army ants
 		"leaderName": "Aenictus",
@@ -149,6 +177,60 @@
 		"innerColor": [190,220,60],
 		"uniqueName": "Nomadic Terror",
 		"cities": ["Dorylini Anthill"]
+	},
+
+	{
+		"name": "Fire Ants",
+		"leaderName": "Rifa",
+		"adjective": ["fire"],
+		"startBias": [""],
+		"preferredVictoryType": "Domination",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"denounced": "",
+		"declaringfriendship": "",
+
+		"outerColor": [255,0,0],
+		"innerColor": [200,0,0],
+		"uniqueName": "Rise like the Sun, Burn like the Light",
+		"cities": ["Fire Anthill"]
+	}
+
+	{
+		"name": "Lemon Ants",
+		"leaderName": "Duro",
+		"adjective": ["lemon"],
+		"startBias": [""],
+		"preferredVictoryType": "Domination",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"denounced": "",
+		"declaringfriendship": "",
+
+		"outerColor": [212,235,61],
+		"innerColor": [32,158,34],
+		"uniqueName": "Pure Homeland",
+		"cities": ["Lemon Anthill"]
 	}
 
 	//Barbarian
