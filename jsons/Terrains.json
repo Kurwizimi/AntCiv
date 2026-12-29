@@ -147,6 +147,7 @@
 		"RGB": [105,125,72],
 		"occursOn": ["Sand","Soil","Concrete"],
 		"uniques": ["Rough terrain",
+					"[+1 Gold] <after discovering [Burrowing]>",
 					"[+5] Strength for cities built on this terrain",
 					"Has an elevation of [1] for visibility calculations",
 					"Occurs in groups around high elevations",
