@@ -34,7 +34,7 @@
 		"name": "Relocate Bivouac",
 		"cost": 150,
 		"hurryCostModifier": 200,
-		"uniques": ["Remove [Bivouac] [in all cities] <hidden from users>", "Gain a free [Palace] [in this city] <hidden from users>", 
+		"uniques": ["Remove [Bivouac] [in all cities] <hidden from users>", "Gain a free [Bivouac] [in this city] <hidden from users>", 
 					"Unavailable <in cities with a [Bivouac]> <hidden from users>", 
 					"Only available <for [Dorilini Ants] Civilizations>",
 					"Cost increases by [15] when built <hidden from users>",
@@ -49,6 +49,12 @@
 		"uniques": ["Destroyed when the city is captured"]
 	},
 	{
+		"name": "Workers Chamber",
+		"production": 1,
+		"cost": 20,
+		"uniques": ["Comment [Allows for the construction of Civilian units]"]
+	},
+	{
 		"name": "Shrine to the Queen",
 		"faith": 1,
 		"cost": 40,
@@ -58,13 +64,6 @@
 	},
 
 	//ERA 1
-	{
-		"name": "Workers Chamber",
-		"production": 1,
-		"cost": 20,
-		"uniques": ["Comment [Allows for the construction of Civilian units]"],
-		"requiredTech": "Burrowing"
-	},
 	{
 		"name": "Soldiers Chamber",
 		"production": 1,
@@ -78,6 +77,14 @@
 		"cost": 25,
 		"uniques": ["[+1 Food] from [{unimproved} {Bonus resource}] tiles [in this city]"],
 		"requiredTech": "Storage"
+	},
+	{
+		"name": "Shrine to the Queen",
+		"faith": 1,
+		"cost": 40,
+		"maintenance": 1,
+		"requiredTech": "Storage",
+		"uniques": ["Only available <when religion is enabled>"]
 	},
 	{
 		"name": "Resource Storage",
